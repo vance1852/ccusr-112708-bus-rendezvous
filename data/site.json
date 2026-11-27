@@ -1,0 +1,68 @@
+{
+  "routes": {
+    "PARK": [
+      "P0",
+      "HUB",
+      "B0"
+    ],
+    "SCENE": [
+      "HUB",
+      "GATE",
+      "HILL"
+    ]
+  },
+  "berths": {
+    "west": {
+      "accessible": true
+    },
+    "east": {
+      "accessible": false
+    }
+  },
+  "vehicles": {
+    "A11": {
+      "route": "PARK",
+      "ramp": true
+    },
+    "B21": {
+      "route": "SCENE",
+      "ramp": true,
+      "seats": 6
+    },
+    "B22": {
+      "route": "SCENE",
+      "ramp": true,
+      "seats": 6
+    }
+  },
+  "rules": {
+    "min_headway_s": 35,
+    "max_hold_s": 20,
+    "max_transfer_s": 75
+  },
+  "routes_travel_s": {
+    "SCENE": {
+      "HUB_to_GATE": 32,
+      "GATE_to_HILL": 45
+    }
+  },
+  "group_policy": {
+    "pair": "atomic",
+    "family": "split"
+  },
+  "wire_fields": {
+    "transfer": "转乘号 群组 人数 需要坡板 首班",
+    "dock": "车辆 泊位 实靠号",
+    "door": "车辆 动作号 状态",
+    "ramp": "车辆 动作号 状态",
+    "hold": "车辆 转乘号 截至秒",
+    "confirm": "车辆 转乘号",
+    "depart": "车辆 泊位 实靠号",
+    "board": "转乘号 车辆 人数 实靠号",
+    "assign": "泊位 车辆",
+    "headway": "线路 下一站 最近离站秒",
+    "link": "连接态",
+    "ask": "转乘号",
+    "arrival": "车辆 实靠号 下车人数"
+  }
+}
