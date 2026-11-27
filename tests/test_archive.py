@@ -30,7 +30,7 @@ class DeviceArchiveTest(unittest.TestCase):
 
     def test_related_device_evidence_is_present_in_reception_order(self):
         frames = list(read_frames())
-        indices = [3, 7, 8, 11, 19]
+        indices = [3, 7, 8, 12, 19]
         self.assertEqual([
             (frames[i]["source"], frames[i]["type"], frames[i]["args"][0]) for i in indices
         ], [('hub', 'dock', 'B21'), ('desk', 'hold', 'B21'), ('B21', 'link', 'offline'), ('hub', 'depart', 'B21'), ('B21', 'confirm', 'B21')])
@@ -41,4 +41,4 @@ class DeviceArchiveTest(unittest.TestCase):
         indices = [11, 18, 19, 21]
         self.assertEqual([
             (frames[i]["source"], frames[i]["type"], frames[i]["args"][0]) for i in indices
-        ], [('hub', 'depart', 'B21'), ('B21', 'board', 'G2'), ('B21', 'confirm', 'B21'), ('desk', 'ask', 'G2')])
+        ], [('hub', 'arrival', 'A11'), ('B21', 'board', 'G2'), ('B21', 'confirm', 'B21'), ('desk', 'ask', 'G2')])

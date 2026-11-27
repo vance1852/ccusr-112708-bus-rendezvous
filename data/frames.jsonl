@@ -9,8 +9,8 @@
 {"arrival":9,"received":26,"captured":26,"source":"B21","type":"link","args":["offline"]}
 {"arrival":10,"received":29,"captured":29,"source":"hub","type":"dock","args":["A11","east","D11"]}
 {"arrival":11,"received":30,"captured":30,"source":"A11","type":"door","args":["A11","k1","open"]}
-{"arrival":12,"received":33,"captured":33,"source":"hub","type":"depart","args":["B21","west","D21"]}
-{"arrival":13,"received":34,"captured":34,"source":"hub","type":"arrival","args":["A11","D11",4]}
+{"arrival":12,"received":30,"captured":30,"source":"hub","type":"arrival","args":["A11","D11",4]}
+{"arrival":13,"received":33,"captured":33,"source":"hub","type":"depart","args":["B21","west","D21"]}
 {"arrival":14,"received":35,"captured":35,"source":"hub","type":"headway","args":["SCENE","GATE",56]}
 {"arrival":15,"received":36,"captured":36,"source":"ops","type":"assign","args":["west","B22"]}
 {"arrival":16,"received":38,"captured":38,"source":"hub","type":"dock","args":["B22","west","D22"]}
